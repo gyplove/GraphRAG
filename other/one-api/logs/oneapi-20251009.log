@@ -1,0 +1,198 @@
+[SYS] 2025/10/09 - 20:59:30 | One API v0.6.8 started 
+[SYS] 2025/10/09 - 20:59:30 | SQL_DSN not set, using SQLite as database 
+[SYS] 2025/10/09 - 20:59:30 | database migration started 
+[SYS] 2025/10/09 - 20:59:31 | database migrated 
+[SYS] 2025/10/09 - 20:59:31 | no user exists, creating a root user for you: username is root, password is 123456 
+[SYS] 2025/10/09 - 20:59:31 | REDIS_CONN_STRING not set, Redis is not enabled 
+[SYS] 2025/10/09 - 20:59:31 | using theme default 
+[SYS] 2025/10/09 - 20:59:31 | initializing token encoders 
+[SYS] 2025/10/09 - 21:01:51 | token encoders initialized 
+[SYS] 2025/10/09 - 21:01:51 | server started on http://localhost:3000 
+[SYS] 2025/10/09 - 21:05:01 | One API v0.6.8 started 
+[SYS] 2025/10/09 - 21:05:01 | SQL_DSN not set, using SQLite as database 
+[SYS] 2025/10/09 - 21:05:01 | database migration started 
+[SYS] 2025/10/09 - 21:05:01 | database migrated 
+[SYS] 2025/10/09 - 21:05:01 | REDIS_CONN_STRING not set, Redis is not enabled 
+[SYS] 2025/10/09 - 21:05:01 | using theme default 
+[SYS] 2025/10/09 - 21:05:01 | initializing token encoders 
+[SYS] 2025/10/09 - 21:05:02 | token encoders initialized 
+[SYS] 2025/10/09 - 21:05:02 | server started on http://localhost:3000 
+[GIN] 2025/10/09 - 21:05:19 | 2025100921051898365860015828950 | 200 |    224.2845ms |       127.0.0.1 |     GET /
+[GIN] 2025/10/09 - 21:05:19 | 2025100921051927058640039690144 | 200 |     29.6494ms |       127.0.0.1 |     GET /static/css/main.e889a93a.css
+[GIN] 2025/10/09 - 21:05:19 | 2025100921051926928680065588706 | 200 |     37.3354ms |       127.0.0.1 |     GET /static/js/main.b27c45fe.js
+[GIN] 2025/10/09 - 21:05:20 | 202510092105205203540069617134 | 200 |            0s |       127.0.0.1 |     GET /logo.png
+[GIN] 2025/10/09 - 21:05:20 | 202510092105205203540069617134 | 200 |            0s |       127.0.0.1 |     GET /static/js/832.f0660d30.chunk.js
+[GIN] 2025/10/09 - 21:05:20 | 202510092105207860880018516168 | 200 |      1.8621ms |       127.0.0.1 |     GET /static/media/icons.38c6d8bab26db77d8c80.woff2
+[GIN] 2025/10/09 - 21:05:20 | 202510092105208303470058704615 | 200 |      1.4121ms |       127.0.0.1 |     GET /api/status
+[GIN] 2025/10/09 - 21:05:20 | 2025100921052015350590073785991 | 200 |       391.4µs |       127.0.0.1 |     GET /api/notice
+[GIN] 2025/10/09 - 21:05:20 | 2025100921052015350590073785991 | 200 |       391.4µs |       127.0.0.1 |     GET /api/home_page_content
+[GIN] 2025/10/09 - 21:06:12 | 2025100921061235694300034574738 | 200 |            0s |       127.0.0.1 |     GET /api/notice
+[GIN] 2025/10/09 - 21:06:12 | 2025100921061236215560095803132 | 200 |       694.8µs |       127.0.0.1 |     GET /api/home_page_content
+[GIN] 2025/10/09 - 21:06:24 | 2025100921062437477410028652485 | 200 |      1.2366ms |       127.0.0.1 |     GET /static/js/585.46f10364.chunk.js
+[GIN] 2025/10/09 - 21:06:24 | 2025100921062439015080055647287 | 200 |       972.7µs |       127.0.0.1 |     GET /api/about
+[GIN] 2025/10/09 - 21:06:36 | 2025100921063611672840077319004 | 200 |       736.3µs |       127.0.0.1 |     GET /api/notice
+[GIN] 2025/10/09 - 21:06:36 | 2025100921063612556190015692103 | 200 |            0s |       127.0.0.1 |     GET /api/home_page_content
+[GIN] 2025/10/09 - 21:07:23 | 2025100921072316731050081832709 | 200 |       2.766ms |       127.0.0.1 |    POST /api/user/login
+[GIN] 2025/10/09 - 21:07:30 | 202510092107306573920076703758 | 200 |      1.5619ms |       127.0.0.1 |    POST /api/user/login
+[GIN] 2025/10/09 - 21:07:45 | 202510092107455633550000343206 | 200 |       750.8µs |       127.0.0.1 |     GET /api/notice
+[GIN] 2025/10/09 - 21:07:45 | 202510092107455916530019026360 | 200 |       564.5µs |       127.0.0.1 |     GET /api/home_page_content
+[GIN] 2025/10/09 - 21:07:57 | 2025100921075780468460062315718 | 200 |      1.1265ms |       127.0.0.1 |     GET /api/reset_password?email=2898694631@qq.com&turnstile=
+[GIN] 2025/10/09 - 21:08:01 | 2025100921080172559960009603188 | 200 |       757.2µs |       127.0.0.1 |     GET /api/notice
+[GIN] 2025/10/09 - 21:08:01 | 2025100921080173494790043406878 | 200 |            0s |       127.0.0.1 |     GET /api/home_page_content
+[GIN] 2025/10/09 - 21:08:15 | 202510092108151488360077374909 | 200 |            0s |       127.0.0.1 |     GET /channel
+[GIN] 2025/10/09 - 21:08:15 | 2025100921081543288060052071108 | 200 |       804.8µs |       127.0.0.1 |     GET /api/status
+[SYS] 2025/10/09 - 21:10:04 | One API v0.6.8 started 
+[SYS] 2025/10/09 - 21:10:04 | SQL_DSN not set, using SQLite as database 
+[SYS] 2025/10/09 - 21:10:04 | database migration started 
+[SYS] 2025/10/09 - 21:10:04 | database migrated 
+[SYS] 2025/10/09 - 21:10:04 | REDIS_CONN_STRING not set, Redis is not enabled 
+[SYS] 2025/10/09 - 21:10:04 | using theme default 
+[SYS] 2025/10/09 - 21:10:04 | initializing token encoders 
+[SYS] 2025/10/09 - 21:10:04 | token encoders initialized 
+[SYS] 2025/10/09 - 21:10:04 | server started on http://localhost:3000 
+[SYS] 2025/10/09 - 21:10:53 | One API v0.6.8 started 
+[SYS] 2025/10/09 - 21:10:53 | SQL_DSN not set, using SQLite as database 
+[SYS] 2025/10/09 - 21:10:53 | database migration started 
+[SYS] 2025/10/09 - 21:10:53 | database migrated 
+[SYS] 2025/10/09 - 21:10:53 | REDIS_CONN_STRING not set, Redis is not enabled 
+[SYS] 2025/10/09 - 21:10:53 | using theme default 
+[SYS] 2025/10/09 - 21:10:53 | initializing token encoders 
+[SYS] 2025/10/09 - 21:10:54 | token encoders initialized 
+[SYS] 2025/10/09 - 21:10:54 | server started on http://localhost:3000 
+[FATAL] 2025/10/09 - 21:10:54 | [failed to start HTTP server: listen tcp :3000: bind: Only one usage of each socket address (protocol/network address/port) is normally permitted.] 
+[GIN] 2025/10/09 - 21:11:09 | 2025100921110946613500044968060 | 200 |            0s |       127.0.0.1 |     GET /login
+[GIN] 2025/10/09 - 21:11:09 | 2025100921110963852890038903586 | 200 |       767.4µs |       127.0.0.1 |     GET /api/status
+[GIN] 2025/10/09 - 21:11:12 | 2025100921111219588280087212607 | 200 |         455µs |       127.0.0.1 |     GET /login
+[GIN] 2025/10/09 - 21:11:12 | 2025100921111229192450029644600 | 200 |       371.1µs |       127.0.0.1 |     GET /api/status
+[GIN] 2025/10/09 - 21:11:12 | 2025100921111240940080068052147 | 200 |            0s |       127.0.0.1 |     GET /login
+[GIN] 2025/10/09 - 21:11:12 | 2025100921111251281330051859102 | 200 |       379.1µs |       127.0.0.1 |     GET /api/status
+[GIN] 2025/10/09 - 21:11:17 | 2025100921111759183530014360791 | 200 |    218.2124ms |       127.0.0.1 |     GET /
+[GIN] 2025/10/09 - 21:11:17 | 2025100921111791811480039508386 | 200 |            0s |       127.0.0.1 |     GET /api/status
+[GIN] 2025/10/09 - 21:11:17 | 2025100921111794391460048639721 | 200 |            0s |       127.0.0.1 |     GET /api/home_page_content
+[GIN] 2025/10/09 - 21:11:17 | 2025100921111794292840084220502 | 200 |      1.4915ms |       127.0.0.1 |     GET /api/notice
+[GIN] 2025/10/09 - 21:11:42 | 2025100921114286416190028638116 | 200 |       729.6µs |       127.0.0.1 |    POST /api/user/register?turnstile=
+[GIN] 2025/10/09 - 21:11:50 | 2025100921115010939980085823441 | 200 |       674.4µs |       127.0.0.1 |    POST /api/user/register?turnstile=
+[GIN] 2025/10/09 - 21:11:50 | 2025100921115044582740017168462 | 200 |       999.2µs |       127.0.0.1 |    POST /api/user/register?turnstile=
+[GIN] 2025/10/09 - 21:11:59 | 2025100921115937914360088429677 | 200 |    118.4844ms |       127.0.0.1 |    POST /api/user/register?turnstile=
+[GIN] 2025/10/09 - 21:12:02 | 2025100921120283463040093642994 | 200 |    112.4782ms |       127.0.0.1 |    POST /api/user/login
+[GIN] 2025/10/09 - 21:12:02 | 2025100921120299016370081739416 | 200 |      1.0044ms |       127.0.0.1 |     GET /api/token/?p=0&order=
+[GIN] 2025/10/09 - 21:12:11 | 2025100921121141091140010201036 | 200 |      1.3952ms |       127.0.0.1 |     GET /api/notice
+[GIN] 2025/10/09 - 21:12:11 | 2025100921121141952850036734781 | 200 |       546.1µs |       127.0.0.1 |     GET /api/home_page_content
+[GIN] 2025/10/09 - 21:12:12 | 2025100921121274874060088168786 | 200 |       619.7µs |       127.0.0.1 |     GET /api/token/?p=0&order=
+[GIN] 2025/10/09 - 21:12:15 | 2025100921121510830320030802566 | 200 |       1.047ms |       127.0.0.1 |     GET /api/user/self
+[GIN] 2025/10/09 - 21:12:15 | 2025100921121596662600043194329 | 200 |         555µs |       127.0.0.1 |     GET /api/token/?p=0&order=
+[GIN] 2025/10/09 - 21:12:16 | 2025100921121695402550083129239 | 200 |      1.0668ms |       127.0.0.1 |     GET /api/user/available_models
+[GIN] 2025/10/09 - 21:12:33 | 2025100921123311989760085507610 | 200 |            0s |       127.0.0.1 |     GET /api/about
+[GIN] 2025/10/09 - 21:12:35 | 2025100921123556163320004216485 | 200 |       507.1µs |       127.0.0.1 |     GET /api/log/self?p=0&type=0&token_name=&model_name=&start_timestamp=0&end_timestamp=1760019155
+[GIN] 2025/10/09 - 21:12:39 | 202510092112391405920088509929 | 200 |      1.3232ms |       127.0.0.1 |     GET /api/user/self
+[GIN] 2025/10/09 - 21:12:39 | 2025100921123976306070033481639 | 200 |      1.0741ms |       127.0.0.1 |     GET /api/token/?p=0&order=
+[GIN] 2025/10/09 - 21:12:50 | 2025100921125015981640023452984 | 200 |       530.2µs |       127.0.0.1 |     GET /api/notice
+[GIN] 2025/10/09 - 21:12:50 | 2025100921125017054870039852733 | 200 |       625.7µs |       127.0.0.1 |     GET /api/home_page_content
+[SYS] 2025/10/09 - 21:19:48 | One API v0.6.10 started 
+[SYS] 2025/10/09 - 21:19:48 | SQL_DSN not set, using SQLite as database 
+[SYS] 2025/10/09 - 21:19:48 | database migration started 
+[FATAL] 2025/10/09 - 21:19:48 | [failed to migrate database: duplicate column name: system_prompt] 
+[SYS] 2025/10/09 - 21:19:57 | One API v0.6.10 started 
+[SYS] 2025/10/09 - 21:19:57 | SQL_DSN not set, using SQLite as database 
+[SYS] 2025/10/09 - 21:19:57 | database migration started 
+[SYS] 2025/10/09 - 21:19:57 | database migrated 
+[SYS] 2025/10/09 - 21:19:57 | REDIS_CONN_STRING not set, Redis is not enabled 
+[SYS] 2025/10/09 - 21:19:57 | using theme default 
+[SYS] 2025/10/09 - 21:19:57 | initializing token encoders 
+[SYS] 2025/10/09 - 21:19:58 | token encoders initialized 
+[SYS] 2025/10/09 - 21:19:58 | server started on http://localhost:3000 
+[GIN] 2025/10/09 - 21:20:02 | 2025100921200277186720004154459 | 200 |    136.1795ms |       127.0.0.1 |     GET /
+[GIN] 2025/10/09 - 21:20:02 | 2025100921200295509760096443450 | 200 |     20.3869ms |       127.0.0.1 |     GET /static/css/main.57dac90b.css
+[GIN] 2025/10/09 - 21:20:02 | 2025100921200295321270070630561 | 200 |     28.3191ms |       127.0.0.1 |     GET /static/js/main.c58925f6.js
+[GIN] 2025/10/09 - 21:20:03 | 2025100921200339199900037612598 | 200 |            0s |       127.0.0.1 |     GET /api/status
+[GIN] 2025/10/09 - 21:20:03 | 2025100921200342632320019858590 | 200 |            0s |       127.0.0.1 |     GET /api/notice
+[GIN] 2025/10/09 - 21:20:03 | 2025100921200342632320019858590 | 200 |       626.4µs |       127.0.0.1 |     GET /api/home_page_content
+[GIN] 2025/10/09 - 21:20:12 | 2025100921201261343320091758209 | 200 |            0s |       127.0.0.1 |     GET /
+[GIN] 2025/10/09 - 21:20:13 | 2025100921201322397830001075968 | 200 |       508.8µs |       127.0.0.1 |     GET /api/status
+[GIN] 2025/10/09 - 21:20:13 | 2025100921201325248960053765434 | 200 |            0s |       127.0.0.1 |     GET /api/home_page_content
+[GIN] 2025/10/09 - 21:20:13 | 2025100921201325248960053765434 | 200 |            0s |       127.0.0.1 |     GET /api/notice
+[GIN] 2025/10/09 - 21:20:38 | 2025100921203819648520063180161 | 200 |            0s |       127.0.0.1 |     GET /api/about
+[GIN] 2025/10/09 - 21:20:39 | 2025100921203977653370078953949 | 401 |            0s |       127.0.0.1 |     GET /api/log/self?p=0&type=0&token_name=&model_name=&start_timestamp=0&end_timestamp=1760019639
+[GIN] 2025/10/09 - 21:20:39 | 2025100921203980675010015862969 | 200 |            0s |       127.0.0.1 |     GET /login?expired=true
+[GIN] 2025/10/09 - 21:20:39 | 2025100921203995290770084109894 | 200 |            0s |       127.0.0.1 |     GET /api/status
+[GIN] 2025/10/09 - 21:20:43 | 2025100921204338232200058247334 | 200 |    110.6517ms |       127.0.0.1 |    POST /api/user/login
+[GIN] 2025/10/09 - 21:20:43 | 2025100921204352695440012813349 | 200 |         936µs |       127.0.0.1 |     GET /api/token/?p=0&order=
+[GIN] 2025/10/09 - 21:20:46 | 2025100921204622559050061178679 | 200 |       506.7µs |       127.0.0.1 |     GET /api/user/available_models
+[GIN] 2025/10/09 - 21:21:01 | 2025100921210188641470007980486 | 200 |      6.6706ms |       127.0.0.1 |    POST /api/token/
+[GIN] 2025/10/09 - 21:21:05 | 2025100921210546937150027870684 | 200 |            0s |       127.0.0.1 |     GET /token/add
+[GIN] 2025/10/09 - 21:21:05 | 2025100921210558673200075004555 | 200 |       510.3µs |       127.0.0.1 |     GET /api/user/available_models
+[GIN] 2025/10/09 - 21:21:05 | 2025100921210558724230097594728 | 200 |            0s |       127.0.0.1 |     GET /api/status
+[GIN] 2025/10/09 - 21:21:05 | 2025100921210560394360025927499 | 200 |            0s |       127.0.0.1 |     GET /token/logo.png
+[GIN] 2025/10/09 - 21:21:07 | 2025100921210747510580029213227 | 200 |       602.4µs |       127.0.0.1 |     GET /api/token/?p=0&order=
+[GIN] 2025/10/09 - 21:21:14 | 2025100921211447593800029167568 | 200 |       555.5µs |       127.0.0.1 |     GET /api/token/?p=0&order=
+[GIN] 2025/10/09 - 21:21:19 | 2025100921211981832750070035614 | 200 |      1.1125ms |       127.0.0.1 |     GET /api/log/self?p=0&type=0&token_name=&model_name=&start_timestamp=0&end_timestamp=1760019679
+[GIN] 2025/10/09 - 21:21:22 | 2025100921212296629870026648211 | 200 |            0s |       127.0.0.1 |     GET /api/notice
+[GIN] 2025/10/09 - 21:21:22 | 2025100921212297408590036890108 | 200 |            0s |       127.0.0.1 |     GET /api/home_page_content
+[GIN] 2025/10/09 - 21:22:25 | 2025100921222544680830057038822 | 200 |       534.9µs |       127.0.0.1 |     GET /api/user/logout
+[GIN] 2025/10/09 - 21:22:32 | 2025100921223269762690027377359 | 200 |    111.3081ms |       127.0.0.1 |    POST /api/user/login
+[GIN] 2025/10/09 - 21:22:32 | 2025100921223285725380075046399 | 200 |       611.9µs |       127.0.0.1 |     GET /api/user/self
+[GIN] 2025/10/09 - 21:22:36 | 2025100921223689978300080587631 | 200 |       510.1µs |       127.0.0.1 |     GET /api/channel/?p=0
+[GIN] 2025/10/09 - 21:22:36 | 2025100921223690841670079070125 | 200 |       629.8µs |       127.0.0.1 |     GET /api/models
+[GIN] 2025/10/09 - 21:23:34 | 202510092123347585440067203994 | 200 |            0s |       127.0.0.1 |     GET /api/group/
+[GIN] 2025/10/09 - 21:23:34 | 202510092123347478090083560364 | 200 |      3.2535ms |       127.0.0.1 |     GET /api/channel/models
+[GIN] 2025/10/09 - 21:24:55 | 2025100921245511489410028633293 | 200 |      9.2743ms |       127.0.0.1 |    POST /api/channel/
+[GIN] 2025/10/09 - 21:24:59 | 2025100921245964816210092519489 | 200 |         810µs |       127.0.0.1 |     GET /api/channel/?p=0
+[GIN] 2025/10/09 - 21:24:59 | 2025100921245965709580054451833 | 200 |       601.3µs |       127.0.0.1 |     GET /api/models
+[SYS] 2025/10/09 - 21:25:06 | {"model":"qwen-turbo","input":{"messages":[{"content":"hi","role":"user"}]},"parameters":{"max_tokens":2,"result_format":"message"}} 
+[SYS] 2025/10/09 - 21:25:06 | testing channel #1, response: 
+{"id":"c80f5c44-2142-4893-9997-623d42e28e84","model":"qwen","object":"chat.completion","created":1760016306,"choices":[{"index":0,"message":{"role":"assistant","content":"Hello!"},"finish_reason":"length"}],"usage":{"prompt_tokens":13,"completion_tokens":2,"total_tokens":15}} 
+[GIN] 2025/10/09 - 21:25:06 | 2025100921250654863020003555140 | 200 |    441.2299ms |       127.0.0.1 |     GET /api/channel/test/1?model=qwen-turbo
+[GIN] 2025/10/09 - 21:25:20 | 2025100921252015591280017160239 | 200 |         706µs |       127.0.0.1 |     GET /api/channel/1
+[GIN] 2025/10/09 - 21:25:20 | 2025100921252015731240097057163 | 200 |      2.7135ms |       127.0.0.1 |     GET /api/channel/models
+[GIN] 2025/10/09 - 21:25:20 | 2025100921252016057060087174739 | 200 |            0s |       127.0.0.1 |     GET /api/group/
+[GIN] 2025/10/09 - 21:25:31 | 2025100921253183370470040007723 | 200 |         507µs |       127.0.0.1 |     GET /api/channel/?p=0
+[GIN] 2025/10/09 - 21:25:31 | 2025100921253183421170056587749 | 200 |      1.1001ms |       127.0.0.1 |     GET /api/models
+[SYS] 2025/10/09 - 21:25:32 | {"model":"qwen-turbo","input":{"messages":[{"content":"hi","role":"user"}]},"parameters":{"max_tokens":2,"result_format":"message"}} 
+[SYS] 2025/10/09 - 21:25:33 | testing channel #1, response: 
+{"id":"b771f36e-4a27-456f-aa14-03be326b6fad","model":"qwen","object":"chat.completion","created":1760016333,"choices":[{"index":0,"message":{"role":"assistant","content":"Hello!"},"finish_reason":"length"}],"usage":{"prompt_tokens":13,"completion_tokens":2,"total_tokens":15}} 
+[GIN] 2025/10/09 - 21:25:33 | 2025100921253282680520040311976 | 200 |    213.5754ms |       127.0.0.1 |     GET /api/channel/test/1?model=qwen-turbo
+[GIN] 2025/10/09 - 21:25:38 | 2025100921253891834410048295566 | 200 |       508.2µs |       127.0.0.1 |     GET /api/channel/1
+[GIN] 2025/10/09 - 21:25:38 | 2025100921253892218170076677842 | 200 |            0s |       127.0.0.1 |     GET /api/group/
+[GIN] 2025/10/09 - 21:25:38 | 2025100921253891978610029933373 | 200 |      2.3956ms |       127.0.0.1 |     GET /api/channel/models
+[GIN] 2025/10/09 - 21:25:44 | 2025100921254492253350035898510 | 200 |      9.1108ms |       127.0.0.1 |     PUT /api/channel/
+[GIN] 2025/10/09 - 21:25:47 | 202510092125473906970076156989 | 200 |       508.4µs |       127.0.0.1 |     GET /api/channel/?p=0
+[GIN] 2025/10/09 - 21:25:47 | 202510092125474012270079460106 | 200 |         557µs |       127.0.0.1 |     GET /api/models
+[SYS] 2025/10/09 - 21:25:48 | {"model":"qwen-turbo","input":{"messages":[{"content":"hi","role":"user"}]},"parameters":{"max_tokens":2,"result_format":"message"}} 
+[SYS] 2025/10/09 - 21:25:48 | testing channel #1, response: 
+{"id":"ccac7f58-139a-449b-b1b8-ccd258b97a5e","model":"qwen","object":"chat.completion","created":1760016348,"choices":[{"index":0,"message":{"role":"assistant","content":"Hello!"},"finish_reason":"length"}],"usage":{"prompt_tokens":13,"completion_tokens":2,"total_tokens":15}} 
+[GIN] 2025/10/09 - 21:25:48 | 2025100921254817559330034271832 | 200 |    249.3271ms |       127.0.0.1 |     GET /api/channel/test/1?model=qwen-turbo
+[GIN] 2025/10/09 - 21:25:55 | 2025100921255572544580032852584 | 200 |      1.1541ms |       127.0.0.1 |     GET /api/token/?p=0&order=
+[GIN] 2025/10/09 - 21:25:57 | 2025100921255717549560031761376 | 200 |       508.9µs |       127.0.0.1 |     GET /api/user/available_models
+[GIN] 2025/10/09 - 21:26:39 | 2025100921263945804060093771598 | 200 |      4.3293ms |       127.0.0.1 |    POST /api/token/
+[GIN] 2025/10/09 - 21:26:43 | 2025100921264384760460069760930 | 200 |       508.6µs |       127.0.0.1 |     GET /api/token/?p=0&order=
+[GIN] 2025/10/09 - 21:48:51 | 2025100921485129923140002993471 | 200 |       511.8µs |       127.0.0.1 |     GET /token
+[GIN] 2025/10/09 - 21:48:51 | 2025100921485178020060056628362 | 200 |       507.1µs |       127.0.0.1 |     GET /api/status
+[GIN] 2025/10/09 - 21:48:51 | 2025100921485178020060056628362 | 200 |      1.5805ms |       127.0.0.1 |     GET /api/token/?p=0&order=
+[SYS] 2025/10/09 - 21:54:44 | failed to get token encoder for model qwen-turbo: no encoding for model qwen-turbo, using encoder for gpt-3.5-turbo 
+[INFO] 2025/10/09 - 21:54:44 | 2025100921544484113240098904982 | user 1 has enough quota 500000000000000, trusted and no need to pre-consume 
+[GIN] 2025/10/09 - 21:54:46 | 2025100921544484113240098904982 | 200 |    1.5432188s |       127.0.0.1 |    POST /v1/chat/completions
+[INFO] 2025/10/09 - 21:54:46 | 2025100921544484113240098904982 | record consume log: userId=1, channelId=1, promptTokens=1774, completionTokens=118, modelName=qwen-turbo, tokenName=graphrag, quota=2703, content=模型倍率 1.43，分组倍率 1.00，补全倍率 1.00 
+[INFO] 2025/10/09 - 21:54:46 | 2025100921544642900290077574879 | user 1 has enough quota 499999999997297, trusted and no need to pre-consume 
+[GIN] 2025/10/09 - 21:54:47 | 2025100921544642900290077574879 | 200 |     1.142961s |       127.0.0.1 |    POST /v1/chat/completions
+[INFO] 2025/10/09 - 21:54:47 | 2025100921544642900290077574879 | record consume log: userId=1, channelId=1, promptTokens=239, completionTokens=58, modelName=qwen-turbo, tokenName=graphrag, quota=425, content=模型倍率 1.43，分组倍率 1.00，补全倍率 1.00 
+[INFO] 2025/10/09 - 21:54:47 | 2025100921544758758910059504217 | user 1 has enough quota 499999999996872, trusted and no need to pre-consume 
+[GIN] 2025/10/09 - 21:54:48 | 2025100921544758758910059504217 | 200 |    1.3329373s |       127.0.0.1 |    POST /v1/chat/completions
+[INFO] 2025/10/09 - 21:54:48 | 2025100921544758758910059504217 | record consume log: userId=1, channelId=1, promptTokens=3231, completionTokens=70, modelName=qwen-turbo, tokenName=graphrag, quota=4716, content=模型倍率 1.43，分组倍率 1.00，补全倍率 1.00 
+[INFO] 2025/10/09 - 21:54:48 | 2025100921544896696920078875835 | user 1 has enough quota 499999999992156, trusted and no need to pre-consume 
+[INFO] 2025/10/09 - 21:54:48 | 2025100921544896750670043010187 | user 1 has enough quota 499999999992156, trusted and no need to pre-consume 
+[INFO] 2025/10/09 - 21:54:48 | 2025100921544896804850030738113 | user 1 has enough quota 499999999992156, trusted and no need to pre-consume 
+[INFO] 2025/10/09 - 21:54:48 | 2025100921544896750670043010187 | user 1 has enough quota 499999999992156, trusted and no need to pre-consume 
+[INFO] 2025/10/09 - 21:54:48 | 2025100921544896750670043010187 | user 1 has enough quota 499999999992156, trusted and no need to pre-consume 
+[GIN] 2025/10/09 - 21:54:52 | 2025100921544896696920078875835 | 200 |    3.5237934s |       127.0.0.1 |    POST /v1/chat/completions
+[INFO] 2025/10/09 - 21:54:52 | 2025100921544896696920078875835 | record consume log: userId=1, channelId=1, promptTokens=2236, completionTokens=312, modelName=qwen-turbo, tokenName=graphrag, quota=3641, content=模型倍率 1.43，分组倍率 1.00，补全倍率 1.00 
+[GIN] 2025/10/09 - 21:54:53 | 2025100921544896804850030738113 | 200 |    4.6601724s |       127.0.0.1 |    POST /v1/chat/completions
+[INFO] 2025/10/09 - 21:54:53 | 2025100921544896804850030738113 | record consume log: userId=1, channelId=1, promptTokens=2230, completionTokens=370, modelName=qwen-turbo, tokenName=graphrag, quota=3715, content=模型倍率 1.43，分组倍率 1.00，补全倍率 1.00 
+[GIN] 2025/10/09 - 21:54:55 | 2025100921544896750670043010187 | 200 |    6.6188726s |       127.0.0.1 |    POST /v1/chat/completions
+[INFO] 2025/10/09 - 21:54:55 | 2025100921544896750670043010187 | record consume log: userId=1, channelId=1, promptTokens=2242, completionTokens=556, modelName=qwen-turbo, tokenName=graphrag, quota=3998, content=模型倍率 1.43，分组倍率 1.00，补全倍率 1.00 
+[GIN] 2025/10/09 - 21:54:56 | 2025100921544896750670043010187 | 200 |    7.8040348s |       127.0.0.1 |    POST /v1/chat/completions
+[INFO] 2025/10/09 - 21:54:56 | 2025100921544896750670043010187 | record consume log: userId=1, channelId=1, promptTokens=2238, completionTokens=715, modelName=qwen-turbo, tokenName=graphrag, quota=4219, content=模型倍率 1.43，分组倍率 1.00，补全倍率 1.00 
+[GIN] 2025/10/09 - 21:54:57 | 2025100921544896750670043010187 | 200 |    8.6592149s |       127.0.0.1 |    POST /v1/chat/completions
+[INFO] 2025/10/09 - 21:54:57 | 2025100921544896750670043010187 | record consume log: userId=1, channelId=1, promptTokens=2237, completionTokens=819, modelName=qwen-turbo, tokenName=graphrag, quota=4366, content=模型倍率 1.43，分组倍率 1.00，补全倍率 1.00 
+[INFO] 2025/10/09 - 21:54:57 | 2025100921545764266480097903552 | user 1 has enough quota 499999999972217, trusted and no need to pre-consume 
+[GIN] 2025/10/09 - 21:54:58 | 2025100921545764266480097903552 | 200 |    1.0917916s |       127.0.0.1 |    POST /v1/chat/completions
+[INFO] 2025/10/09 - 21:54:58 | 2025100921545764266480097903552 | record consume log: userId=1, channelId=1, promptTokens=2030, completionTokens=67, modelName=qwen-turbo, tokenName=graphrag, quota=2996, content=模型倍率 1.43，分组倍率 1.00，补全倍率 1.00 

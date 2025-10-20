@@ -1,0 +1,153 @@
+{
+    "total_runtime": 176.01202607154846,
+    "num_documents": 9,
+    "input_load_time": 0,
+    "workflows": {
+        "create_base_text_units": {
+            "overall": 0.35926151275634766,
+            "0_orderby": 0.0039997100830078125,
+            "1_zip": 0.005004405975341797,
+            "2_aggregate_override": 0.007995128631591797,
+            "3_chunk": 0.27973318099975586,
+            "4_select": 0.0060007572174072266,
+            "5_unroll": 0.007001638412475586,
+            "6_rename": 0.0055196285247802734,
+            "7_genid": 0.006997585296630859,
+            "8_unzip": 0.0069997310638427734,
+            "9_copy": 0.006000518798828125,
+            "10_filter": 0.02000904083251953
+        },
+        "create_base_extracted_entities": {
+            "overall": 37.0960853099823,
+            "0_entity_extract": 37.00792646408081,
+            "1_merge_graphs": 0.08115863800048828
+        },
+        "create_final_covariates": {
+            "overall": 41.80724048614502,
+            "0_extract_covariates": 41.74172019958496,
+            "1_window": 0.00899505615234375,
+            "2_genid": 0.008525609970092773,
+            "3_convert": 0.020999431610107422,
+            "4_rename": 0.008999347686767578,
+            "5_select": 0.009999990463256836
+        },
+        "create_summarized_entities": {
+            "overall": 11.656017541885376,
+            "0_summarize_descriptions": 11.646018028259277
+        },
+        "join_text_units_to_covariate_ids": {
+            "overall": 0.03901219367980957,
+            "0_select": 0.010999679565429688,
+            "1_aggregate_override": 0.017011165618896484
+        },
+        "create_base_entity_graph": {
+            "overall": 0.38359546661376953,
+            "0_cluster_graph": 0.3596007823944092,
+            "1_select": 0.011994123458862305
+        },
+        "create_final_entities": {
+            "overall": 3.919173240661621,
+            "0_unpack_graph": 0.13865423202514648,
+            "1_rename": 0.014005422592163086,
+            "2_select": 0.013999462127685547,
+            "3_dedupe": 0.014997005462646484,
+            "4_rename": 0.015010356903076172,
+            "5_filter": 0.03751635551452637,
+            "6_text_split": 0.03199648857116699,
+            "7_drop": 0.020911693572998047,
+            "8_merge": 0.07124042510986328,
+            "9_text_embed": 3.489342212677002,
+            "10_drop": 0.01697826385498047,
+            "11_filter": 0.041524648666381836
+        },
+        "create_final_nodes": {
+            "overall": 1.3326406478881836,
+            "0_layout_graph": 0.48612260818481445,
+            "1_unpack_graph": 0.42997074127197266,
+            "2_unpack_graph": 0.1520397663116455,
+            "3_drop": 0.01827073097229004,
+            "4_filter": 0.052002906799316406,
+            "5_select": 0.020007848739624023,
+            "6_rename": 0.019016027450561523,
+            "7_join": 0.03168535232543945,
+            "8_convert": 0.0865168571472168,
+            "9_rename": 0.021008014678955078
+        },
+        "create_final_communities": {
+            "overall": 1.0076568126678467,
+            "0_unpack_graph": 0.15454578399658203,
+            "1_unpack_graph": 0.1490333080291748,
+            "2_aggregate_override": 0.025000333786010742,
+            "3_join": 0.034009695053100586,
+            "4_join": 0.032515525817871094,
+            "5_concat": 0.02200031280517578,
+            "6_filter": 0.3430213928222656,
+            "7_aggregate_override": 0.03451991081237793,
+            "8_join": 0.029639005661010742,
+            "9_filter": 0.05285215377807617,
+            "10_fill": 0.02400064468383789,
+            "11_merge": 0.03699851036071777,
+            "12_copy": 0.023006200790405273,
+            "13_select": 0.02551436424255371
+        },
+        "join_text_units_to_entity_ids": {
+            "overall": 0.10651826858520508,
+            "0_select": 0.02500319480895996,
+            "1_unroll": 0.027004003524780273,
+            "2_aggregate_override": 0.02951192855834961
+        },
+        "create_final_relationships": {
+            "overall": 0.5208830833435059,
+            "0_unpack_graph": 0.17003750801086426,
+            "1_filter": 0.06751847267150879,
+            "2_rename": 0.026511430740356445,
+            "3_filter": 0.08144497871398926,
+            "4_drop": 0.02751636505126953,
+            "5_compute_edge_combined_degree": 0.03533196449279785,
+            "6_convert": 0.057521820068359375,
+            "7_convert": 0.028000831604003906
+        },
+        "join_text_units_to_relationship_ids": {
+            "overall": 0.1915743350982666,
+            "0_select": 0.031001806259155273,
+            "1_unroll": 0.031531333923339844,
+            "2_aggregate_override": 0.06951475143432617,
+            "3_select": 0.030527114868164062
+        },
+        "create_final_community_reports": {
+            "overall": 70.70937871932983,
+            "0_prepare_community_reports_nodes": 0.04500007629394531,
+            "1_prepare_community_reports_edges": 0.0425260066986084,
+            "2_prepare_community_reports_claims": 0.03499913215637207,
+            "3_restore_community_hierarchy": 0.04124259948730469,
+            "4_prepare_community_reports": 0.5819275379180908,
+            "5_create_community_reports": 69.89816975593567,
+            "6_window": 0.033997535705566406
+        },
+        "create_final_text_units": {
+            "overall": 0.29793810844421387,
+            "0_select": 0.03399991989135742,
+            "1_rename": 0.034510135650634766,
+            "2_join": 0.040647029876708984,
+            "3_join": 0.03997921943664551,
+            "4_join": 0.041005611419677734,
+            "5_aggregate_override": 0.04029393196105957,
+            "6_select": 0.03497910499572754
+        },
+        "create_base_documents": {
+            "overall": 0.4591336250305176,
+            "0_unroll": 0.03754615783691406,
+            "1_select": 0.03600120544433594,
+            "2_rename": 0.036401987075805664,
+            "3_join": 0.04152035713195801,
+            "4_aggregate_override": 0.03899884223937988,
+            "5_join": 0.04312944412231445,
+            "6_rename": 0.03800201416015625,
+            "7_convert": 0.15153288841247559
+        },
+        "create_final_documents": {
+            "overall": 0.0770411491394043,
+            "0_rename": 0.038002967834472656
+        }
+    }
+}

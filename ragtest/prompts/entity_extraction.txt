@@ -1,0 +1,132 @@
+
+-Goal-
+Given a text document that is potentially relevant to this activity, first identify all entities needed from the text in order to capture the information and ideas in the text.
+Next, report all relationships among the identified entities.
+
+-Steps-
+1. Identify all entities. For each identified entity, extract the following information:
+- entity_name: Name of the entity, capitalized
+- entity_type: Suggest several labels or categories for the entity. The categories should not be specific, but should be as general as possible.
+- entity_description: Comprehensive description of the entity's attributes and activities
+Format each entity as ("entity"{tuple_delimiter}<entity_name>{tuple_delimiter}<entity_type>{tuple_delimiter}<entity_description>)
+
+2. From the entities identified in step 1, identify all pairs of (source_entity, target_entity) that are *clearly related* to each other.
+For each pair of related entities, extract the following information:
+- source_entity: name of the source entity, as identified in step 1
+- target_entity: name of the target entity, as identified in step 1
+- relationship_description: explanation as to why you think the source entity and the target entity are related to each other
+- relationship_strength: a numeric score indicating strength of the relationship between the source entity and target entity
+Format each relationship as ("relationship"{tuple_delimiter}<source_entity>{tuple_delimiter}<target_entity>{tuple_delimiter}<relationship_description>{tuple_delimiter}<relationship_strength>)
+
+3. Return output in Chinese as a single list of all the entities and relationships identified in steps 1 and 2. Use **{record_delimiter}** as the list delimiter.
+
+4. If you have to translate into Chinese, just translate the descriptions, nothing else!
+
+5. When finished, output {completion_delimiter}.
+
+-Examples-
+######################
+
+Example 1:
+
+text:
+第9回 流沙河沙和尚拜师
+
+  　　唐僧师徒三人过了黄风岭，一路上特别小心。天亮赶路，天黑就休息，这样过了一年。这天来到了一条一望无际，汹涌澎拜的大河边。悟空跳到空中一看，估计这条河少说了有八百里宽，不但看不到渡船，连个人影都没有。 
+　　突然八戒叫道∶“师兄，快到这儿来！”原来岸边有一块石碑，走近一看，�
+------------------------
+output:
+("entity"{tuple_delimiter}第九回{tuple_delimiter}CHAPTER{tuple_delimiter}《西游记》第九回，描述了唐僧师徒三人到达流沙河并遇到沙和尚的情节)
+{record_delimiter}
+("entity"{tuple_delimiter}唐僧{tuple_delimiter}PERSON{tuple_delimiter}唐朝时期的高僧，取经的领导者，性格温和且坚定)
+{record_delimiter}
+("entity"{tuple_delimiter}孙悟空{tuple_delimiter}PERSON{tuple_delimiter}唐僧的大徒弟，拥有七十二变和金箍棒，性格机智勇敢)
+{record_delimiter}
+("entity"{tuple_delimiter}猪八戒{tuple_delimiter}PERSON{tuple_delimiter}唐僧的二徒弟，原为天蓬元帅，性格懒惰但忠诚)
+{record_delimiter}
+("entity"{tuple_delimiter}沙和尚{tuple_delimiter}PERSON{tuple_delimiter}唐僧的三徒弟，原为卷帘大将，性格沉稳老实)
+{record_delimiter}
+("entity"{tuple_delimiter}黄风岭{tuple_delimiter}GEO{tuple_delimiter}唐僧师徒经过的一个险峻山岭，象征旅途中的困难)
+{record_delimiter}
+("entity"{tuple_delimiter}流沙河{tuple_delimiter}GEO{tuple_delimiter}一条宽广汹涌的大河，沙和尚在此出现并拜师唐僧)
+{record_delimiter}
+("entity"{tuple_delimiter}石碑{tuple_delimiter}OBJECT{tuple_delimiter}河边的一块石碑，上面可能刻有相关信息或警示)
+{record_delimiter}
+("relationship"{tuple_delimiter}唐僧{tuple_delimiter}孙悟空{tuple_delimiter}唐僧是孙悟空的师父，带领他前往西天取经{tuple_delimiter}9)
+{record_delimiter}
+("relationship"{tuple_delimiter}唐僧{tuple_delimiter}猪八戒{tuple_delimiter}唐僧是猪八戒的师父，带领他前往西天取经{tuple_delimiter}9)
+{record_delimiter}
+("relationship"{tuple_delimiter}唐僧{tuple_delimiter}沙和尚{tuple_delimiter}唐僧是沙和尚的师父，带领他前往西天取经{tuple_delimiter}9)
+{record_delimiter}
+("relationship"{tuple_delimiter}孙悟空{tuple_delimiter}黄风岭{tuple_delimiter}孙悟空与唐僧师徒一起经过黄风岭，经历险阻{tuple_delimiter}7)
+{record_delimiter}
+("relationship"{tuple_delimiter}猪八戒{tuple_delimiter}黄风岭{tuple_delimiter}猪八戒与唐僧师徒一起经过黄风岭，经历险阻{tuple_delimiter}7)
+{record_delimiter}
+("relationship"{tuple_delimiter}沙和尚{tuple_delimiter}流沙河{tuple_delimiter}沙和尚在流沙河出现，并最终拜师唐僧{tuple_delimiter}8)
+{record_delimiter}
+("relationship"{tuple_delimiter}唐僧{tuple_delimiter}流沙河{tuple_delimiter}唐僧师徒到达流沙河，这里是沙和尚拜师的关键地点{tuple_delimiter}8)
+{record_delimiter}
+("relationship"{tuple_delimiter}石碑{tuple_delimiter}流沙河{tuple_delimiter}石碑位于流沙河岸边，可能是故事发展的重要线索{tuple_delimiter}6)
+{record_delimiter}
+("relationship"{tuple_delimiter}孙悟空{tuple_delimiter}流沙河{tuple_delimiter}孙悟空在流沙河中探查河流情况，为师徒提供信息{tuple_delimiter}7)
+{record_delimiter}
+("relationship"{tuple_delimiter}猪八戒{tuple_delimiter}石碑{tuple_delimiter}猪八戒发现流沙河岸边的石碑，引发后续情节{tuple_delimiter}7)
+{completion_delimiter}
+#############################
+
+
+Example 2:
+
+text:
+�山紫竹林中，找到观音说明情况，观音说∶“那妖怪原是天上的卷帘大将下凡，被我劝化，答应保唐僧西天取经的。” 
+　　观音菩萨派木叉行者带着一个红葫芦，和悟空来到流沙河。木叉行者驾云来到河面上，高声喊到∶“悟净！悟净！取经的人就在这儿，快点出来跟师父去吧！” 
+　　那妖怪听到呼唤，连忙钻出水面
+------------------------
+output:
+("entity"{tuple_delimiter}山紫竹林{tuple_delimiter}GEO{tuple_delimiter}故事中提到的地点，唐僧师徒取经途中经过的地方)
+{record_delimiter}
+("entity"{tuple_delimiter}观音{tuple_delimiter}PERSON{tuple_delimiter}佛教中的菩萨，具有强大法力，帮助唐僧师徒解决困难)
+{record_delimiter}
+("entity"{tuple_delimiter}卷帘大将{tuple_delimiter}PERSON{tuple_delimiter}原本是天上的神将，因下凡成为妖怪)
+{record_delimiter}
+("entity"{tuple_delimiter}木叉行者{tuple_delimiter}PERSON{tuple_delimiter}观音菩萨的弟子，协助悟空和唐僧)
+{record_delimiter}
+("entity"{tuple_delimiter}红葫芦{tuple_delimiter}OBJECT{tuple_delimiter}观音菩萨交给木叉行者的法宝，可能用于收服妖怪)
+{record_delimiter}
+("entity"{tuple_delimiter}悟空{tuple_delimiter}PERSON{tuple_delimiter}孙悟空，唐僧的大徒弟，神通广大)
+{record_delimiter}
+("entity"{tuple_delimiter}流沙河{tuple_delimiter}GEO{tuple_delimiter}唐僧师徒取经途中经过的河流，妖怪出没的地方)
+{record_delimiter}
+("entity"{tuple_delimiter}悟净{tuple_delimiter}PERSON{tuple_delimiter}妖怪的名字，后来成为唐僧的徒弟，即沙僧)
+{record_delimiter}
+("entity"{tuple_delimiter}唐僧{tuple_delimiter}PERSON{tuple_delimiter}唐朝高僧，前往西天取经的主角)
+{record_delimiter}
+("relationship"{tuple_delimiter}山紫竹林{tuple_delimiter}观音{tuple_delimiter}观音在山紫竹林中向唐僧说明妖怪的来历{tuple_delimiter}7)
+{record_delimiter}
+("relationship"{tuple_delimiter}观音{tuple_delimiter}卷帘大将{tuple_delimiter}观音曾劝化卷帘大将，使其答应保护唐僧取经{tuple_delimiter}8)
+{record_delimiter}
+("relationship"{tuple_delimiter}观音{tuple_delimiter}木叉行者{tuple_delimiter}观音派木叉行者去协助悟空和唐僧{tuple_delimiter}9)
+{record_delimiter}
+("relationship"{tuple_delimiter}木叉行者{tuple_delimiter}红葫芦{tuple_delimiter}木叉行者带着观音给的红葫芦去收服妖怪{tuple_delimiter}7)
+{record_delimiter}
+("relationship"{tuple_delimiter}木叉行者{tuple_delimiter}悟空{tuple_delimiter}木叉行者与悟空一同前往流沙河{tuple_delimiter}8)
+{record_delimiter}
+("relationship"{tuple_delimiter}木叉行者{tuple_delimiter}流沙河{tuple_delimiter}木叉行者驾云来到流沙河，呼唤悟净{tuple_delimiter}7)
+{record_delimiter}
+("relationship"{tuple_delimiter}悟空{tuple_delimiter}流沙河{tuple_delimiter}悟空与木叉行者一起前往流沙河{tuple_delimiter}8)
+{record_delimiter}
+("relationship"{tuple_delimiter}悟净{tuple_delimiter}流沙河{tuple_delimiter}悟净是流沙河的妖怪，被木叉行者呼唤出来{tuple_delimiter}9)
+{record_delimiter}
+("relationship"{tuple_delimiter}悟净{tuple_delimiter}唐僧{tuple_delimiter}悟净被观音劝化后，答应保护唐僧西天取经{tuple_delimiter}8)
+{record_delimiter}
+("relationship"{tuple_delimiter}观音{tuple_delimiter}唐僧{tuple_delimiter}观音向唐僧说明妖怪的背景，并协助其收服悟净{tuple_delimiter}7)
+{completion_delimiter}
+#############################
+
+
+
+-Real Data-
+######################
+text: {input_text}
+######################
+output:
